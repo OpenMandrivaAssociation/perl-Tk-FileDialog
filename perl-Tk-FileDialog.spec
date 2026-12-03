@@ -1,6 +1,6 @@
 %define name	perl-Tk-FileDialog
 %define version	1.3
-%define release 12
+%define release 13
 
 Summary:	Tk::FileDialog Perl module
 Name:		%name
@@ -9,7 +9,7 @@ Release:	%release
 License:	GPL
 Group:		Development/Perl
 Source0:	http://cpan.uwinnipeg.ca/cpan/authors/id/B/BP/BPOWERS/Tk-FileDialog-%{version}.tar.bz2
-Url:		https://www.cpan.org
+Url:		https://www.cpan.org/
 BuildRequires:	make
 BuildRequires:	perl-devel
 BuildRoot:	%{_tmppath}/%{name}-buildroot
